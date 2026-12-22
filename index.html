@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>[TON PRÉNOM NOM] — Portfolio Génie Électrique</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Barre de navigation -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#accueil" class="brand">
+        <span class="brand-badge">EE</span>
+        <span class="brand-name">[PRÉNOM NOM]</span>
+      </a>
+
+      <nav class="nav" id="nav-menu">
+        <a href="#apropos">À propos</a>
+        <a href="#projets">Projets</a>
+        <a href="#competences">Compétences</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Ouvrir le menu">
+        Menu
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero / En-tête -->
+    <section class="hero" id="accueil">
+      <div class="container">
+        <div class="status-pill">
+          <span class="dot"></span>
+          <span>[Recherche de stage — Période : ex. Été / Automne 2027]</span>
+        </div>
+
+        <div class="hero-grid">
+          <div class="hero-text">
+            <p class="eyebrow">Génie électrique · Asservissement · Électronique de puissance</p>
+            <h1>Bonjour, je suis <span class="accent">[Ton Prénom]</span>.</h1>
+            <p class="lead">
+              Étudiant(e) en <strong>[Ta formation / Niveau]</strong> à <strong>[Ton école]</strong>.
+              Je conçois des systèmes qui relient la simulation, la carte électronique et le monde
+              physique — de la commande moteur au traitement de signaux biomédicaux.
+            </p>
+            <div class="hero-actions">
+              <a href="#projets" class="btn btn-primary">Voir mes 4 projets</a>
+              <a href="assets/cv.pdf" target="_blank" rel="noopener" class="btn btn-secondary">
+                Télécharger mon CV
+              </a>
+            </div>
+          </div>
+
+          <!-- Cartouche technique épuré -->
+          <aside class="spec-card" aria-label="Fiche synthétique">
+            <div class="spec-header">
+              <span>FICHE PROFIL</span>
+              <span>REV 2026.12</span>
+            </div>
+            <dl class="spec-list">
+              <div>
+                <dt>Formation</dt>
+                <dd>[Ex. Ingénieur Génie Électrique]</dd>
+              </div>
+              <div>
+                <dt>École</dt>
+                <dd>[Nom de ton école]</dd>
+              </div>
+              <div>
+                <dt>Localisation</dt>
+                <dd>[Ville, Pays]</dd>
+              </div>
+              <div>
+                <dt>Domaines</dt>
+                <dd>Conversion d'énergie, Commande, PCB, Biomédical</dd>
+              </div>
+              <div>
+                <dt>Disponibilité</dt>
+                <dd>[Dates & durée du stage]</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+
+        <!-- Mini compteurs -->
+        <div class="stats-row">
+          <div class="stat-item">
+            <span class="stat-value">04</span>
+            <span class="stat-label">Projets techniques</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">[X]</span>
+            <span class="stat-label">Cartes PCB conçues</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">[X]</span>
+            <span class="stat-label">OutilsCAO / Simu</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">100%</span>
+            <span class="stat-label">Motivé(e) pour le labo</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01. À propos -->
+    <section class="section" id="apropos">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-num">01</span>
+          <h2>À propos</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-copy">
+            <p>
+              [Rédige ici 3 à 4 lignes sur ton parcours : ce qui t'a donné envie de faire du génie
+              électrique, ce que tu aimes le plus entre la modélisation, le routage PCB, la mesure
+              au banc d'essai ou la programmation embarquée.]
+            </p>
+            <p>
+              Ce portfolio rassemble quatre projets complémentaires pensés pour montrer une
+              chaîne complète : <strong>modéliser, simuler, router, programmer et valider à l'oscilloscope</strong>.
+            </p>
+          </div>
+
+          <div class="about-tracks">
+            <p class="mini-title">Selon votre laboratoire :</p>
+            <ul>
+              <li><strong>Conversion / Variateurs :</strong> projets 01 &amp; 02 (+ 03 en mesure bas bruit)</li>
+              <li><strong>Biomédical / Capteurs :</strong> projets 03 &amp; 04 (+ 01 en actionnement)</li>
+              <li><strong>Robotique / Automatique :</strong> projets 01 &amp; 04</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02. Projets -->
+    <section class="section section-alt" id="projets">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-num">02</span>
+          <h2>Projets sélectionnés</h2>
+        </div>
+
+        <!-- Filtres pratiques pour les professeurs -->
+        <div class="filters" role="tablist" aria-label="Filtrer les projets par domaine">
+          <button class="filter-btn active" data-filter="all">Tous (4)</button>
+          <button class="filter-btn" data-filter="energie">Conversion d'énergie</button>
+          <button class="filter-btn" data-filter="biomedical">Biomédical</button>
+          <button class="filter-btn" data-filter="robotique">Robotique / Automatique</button>
+        </div>
+
+        <!-- Grille générée par script.js -->
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- 03. Compétences -->
+    <section class="section" id="competences">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-num">03</span>
+          <h2>Compétences &amp; Outils</h2>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card">
+            <h3>Simulation &amp; Modélisation</h3>
+            <ul>
+              <li>MATLAB / Simulink</li>
+              <li>LTSpice</li>
+              <li>Analyse fréquentielle (Bode, stabilité)</li>
+              <li>Régulation PID / Boucle fermée</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <h3>Conception Électronique &amp; PCB</h3>
+            <ul>
+              <li>KiCad / Altium Designer</li>
+              <li>Dimensionnement thermique &amp; découplage</li>
+              <li>Électronique analogique bas bruit</li>
+              <li>Routage puissance &amp; CEM de base</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <h3>Embarqué &amp; Code</h3>
+            <ul>
+              <li>STM32 / STM32CubeIDE / ESP32</li>
+              <li>C embarqué (PWM, ADC, Timers)</li>
+              <li>Python (traitement de signal &amp; tracés)</li>
+              <li>Git / GitHub</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <h3>Mesure &amp; Prototypage</h3>
+            <ul>
+              <li>Oscilloscope &amp; multimètre</li>
+              <li>Mesure de rendement &amp; ondulation</li>
+              <li>Soudure CMS / traversant</li>
+              <li>Impression 3D / intégration mécanique</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04. Contact -->
+    <section class="section section-alt" id="contact">
+      <div class="container contact-box">
+        <span class="section-num">04</span>
+        <h2>Échangeons sur votre projet ou sujet de stage</h2>
+        <p>
+          Je suis disponible pour un entretien ou pour vous envoyer le détail technique
+          (schémas, code, courbes de mesure) de l'un de ces projets.
+        </p>
+        <div class="contact-links">
+          <a href="mailto:[ton.email@exemple.com]" class="btn btn-primary">
+            [ton.email@exemple.com]
+          </a>
+          <a href="[https://www.linkedin.com/in/ton-profil]" target="_blank" rel="noopener" class="btn btn-secondary">
+            LinkedIn ↗
+          </a>
+          <a href="[https://github.com/ton-pseudo]" target="_blank" rel="noopener" class="btn btn-secondary">
+            GitHub ↗
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 [Ton Prénom Nom]</span>
+      <span>Portfolio Génie Électrique · Hébergé sur GitHub Pages</span>
+    </div>
+  </footer>
+
+  <!-- Fenêtre modale pour les détails d'un projet -->
+  <div class="modal-backdrop" id="modal-backdrop" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" id="modal-close" aria-label="Fermer">×</button>
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
